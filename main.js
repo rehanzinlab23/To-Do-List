@@ -1,6 +1,10 @@
+// Global
+
 const inputBox = document.getElementById('input-box');
 
 const listContainer = document.getElementById('list-container');
+
+// Function for adding a task
 
 function addTask() {
      if(inputBox === '') {
@@ -17,6 +21,8 @@ function addTask() {
      saveData();
 };
 
+// EventListner for Add Button and Cross(x)
+
 listContainer.addEventListener('click', function(e){
 
 if (e.target.tagName === 'LI') {
@@ -30,12 +36,18 @@ else if (e.target.tagName === 'SPAN') {
 }
 }, false);
 
+// Function for showing data after reload the browser page
+
 function saveData() {
      localStorage.setItem('data', listContainer.innerHTML);
 };
 
+// Function for showing data after closing the browser
+
 function showTask() {
      listContainer.innerHTML = localStorage.getItem('data');
 };
+
+// Calling a Function
 
 showTask();

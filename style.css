@@ -1,3 +1,5 @@
+/* Global */
+
 * {
      margin: 0;
      padding: 0;
@@ -5,12 +7,16 @@
      font-family: 'Poppins', sans-serif;
 }
 
+/* Container */
+
 .container {
      width: 100%;
      min-height: 100vh;
      background: linear-gradient(135deg, #153677, #4e085f);
      padding: 10px;
 }
+
+/* To-Do App */
 
 .todo-app {
      width: 100%;
@@ -33,6 +39,9 @@
      }
 }
 
+
+/* Row */
+
 .row {
      display: flex;
      align-items: center;
@@ -43,6 +52,8 @@
      margin-bottom: 25px;
 }
 
+/* Input */
+
 input {
      flex: 1;
      border: none;
@@ -50,6 +61,8 @@ input {
      background: transparent;
      padding: 10px;
 }
+
+/* Button */
 
 button {
      border: none;
@@ -62,6 +75,8 @@ button {
      cursor: pointer;
 }
 
+/* Ul li */
+
 ul li {
      list-style: none;
      font-size: 17px;
@@ -70,6 +85,8 @@ ul li {
      cursor: pointer;
      position: relative;
 }
+
+/* ul li before */
 
 ul li::before {
      content: '';
@@ -80,9 +97,11 @@ ul li::before {
      background-image: url(img/unchecked.png);
      background-size: cover;
      background-position: center;
-     top: 12px;
+     top: 8px;
      left: 8px;
 }
+
+/* ul li checked */
 
 ul li.checked {
      color: #555;
@@ -93,6 +112,8 @@ ul li.checked::before {
      content: '';
      background-image: url(img/checked.png);
 }
+
+/* ul li span */
 
 ul li span {
      position: absolute;
